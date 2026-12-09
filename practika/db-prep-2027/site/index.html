@@ -1,124 +1,94 @@
 <!DOCTYPE html>
-<html lang=«ru»>
+<html lang="ru">
 <head>
-  <meta charset=«UTF-8»>
-  <meta name=«viewport» content=«width=device-width, initial-scale=1.0»>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Языковая школа — Говорите с миром на его языке</title>
-  <link rel=«stylesheet» href=«css/style.css»>
-  <link rel=«corses.html» href=«courses.html»>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class=«header»>
-    <div class=«container header__row»>
-      <a class=«logo» href=«index.html»>Языковая школа</a>
-      <nav class=«nav»>
-        <a href=«index.html» class=«active»>Главная</a>
-        <a href=«courses.html»>Курсы</a>
-        <a href=«signup.html»>Контакты</a>
-        <a href=«courses.html»>Курсы</a>
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html">Языковая школа</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="courses.html">Курсы</a>
+        <a href="signup.html">Контакты</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!— Hero —>
-    <section class=«hero»>
-      <div class=«container»>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
         <h1>Говорите с миром на его языке</h1>
-        <a href=«signup.html» class=«btn btn—cta»>Записаться на бесплатный урок</a>
+        <a href="signup.html" class="btn btn-cta">Записаться на бесплатный урок</a>
       </div>
     </section>
 
-    <!— 3 карточки преимуществ из ТЗ —>
-    <section class=«advantages»>
-      <div class=«container»>
-        <div class=«advantages__grid»>
-          <article class=«card»>
+    <!-- 3 карточки преимуществ -->
+    <section class="advantages">
+      <div class="container">
+        <div class="advantages__grid">
+          <article class="card">
             <h3>Педагоги</h3>
-            <p>В нашей школе педагоги с опытом за рубежом и носители</p>
+            <p>В нашей школе педагоги с опытом за рубежом и носители языка</p>
           </article>
 
-          <article class=«card»>
+          <article class="card">
             <h3>Группы</h3>
             <p>Группы 6–8 человек или индивидуально</p>
           </article>
 
-          <article class=«card»>
+          <article class="card">
             <h3>Тарифы</h3>
-            <p>Отсутствие скрытых платежей и гибкие скидки. Тарифы: Выгодный (дешевле, без отмен и переносов), Комфортный (дороже, можно отменять), Усиленный (избранные преподаватели + методист)</p>
+            <p>Отсутствие скрытых платежей и гибкие скидки. Тариф под любой бюджет</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!— Слайдер отзывов —>
-    <section class=«reviews»>
-      <div class=«container»>
-        <h2 class=«section-title»>Отзывы наших студентов</h2>
+    <!-- Слайдер отзывов -->
+  <!-- Слайдер отзывов -->
+<section class="reviews">
+  <div class="container">
+    <h2 class="reviews__title">Отзывы наших учеников</h2>
 
-        <div class=«slider»>
-          <button class=«slider__btn slider__btn—prev»>←</button>
+    <div class="slider">
+      <button class="slider__prev" type="button">‹</button>
 
-          <div class=«slider__track»>
-            <div class=«slider__slide»>
-              <div class=«review-card»>
-                <div class=«review-card__top»>
-                  <div class=«review-card__avatar»></div>
-                  <div>
-                    <strong>Анна</strong>
-                    <span>Английский для начинающих</span>
-                  </div>
-                </div>
-                <p>Отличная школа! Преподаватели внимательные, за несколько месяцев начала свободно говорить.</p>
-              </div>
-            </div>
-
-            <div class=«slider__slide»>
-              <div class=«review-card»>
-                <div class=«review-card__top»>
-                  <div class=«review-card__avatar»></div>
-                  <div>
-                    <strong>Игорь</strong>
-                    <span>Разговорный английский</span>
-                  </div>
-                </div>
-                <p>Занимаюсь индивидуально — очень удобно. Рекомендую всем, кто хочет быстрый результат.</p>
-              </div>
-            </div>
-
-            <div class=«slider__slide»>
-              <div class=«review-card»>
-                <div class=«review-card__top»>
-                  <div class=«review-card__avatar»></div>
-                  <div>
-                    <strong>Мария</strong>
-                    <span>Подготовка к IELTS</span>
-                  </div>
-                </div>
-                <p>Сдала IELTS на 7.0. Материал хорошо структурирован, много практики.</p>
-              </div>
-            </div>
+      <div class="slider__viewport">
+        <div class="slider__track">
+          <div class="slider__slide">
+            <p class="review__text">«За 3 месяца научился спокойно разговаривать на работе. Очень доволен преподавателями!»</p>
+            <p class="review__author">— Алексей, IT-специалист</p>
           </div>
 
-          <button class=«slider__btn slider__btn—next»>→</button>
-        </div>
+          <div class="slider__slide">
+            <p class="review__text">«Сдала IELTS на 7.0. Курс интенсивный, но результат того стоит.»</p>
+            <p class="review__author">— Мария, студентка</p>
+          </div>
 
-        <div class=«slider__dots»>
-          <button class=«slider__dot active»></button>
-          <button class=«slider__dot»></button>
-          <button class=«slider__dot»></button>
+          <div class="slider__slide">
+            <p class="review__text">«Наконец-то перестала бояться говорить. Группы небольшие, всем уделяют внимание.»</p>
+            <p class="review__author">— Екатерина, маркетолог</p>
+          </div>
         </div>
       </div>
-    </section>
+
+      <button class="slider__next" type="button">›</button>
+
+      <div class="slider__dots">
+        <button class="slider__dot active" type="button"></button>
+        <button class="slider__dot" type="button"></button>
+        <button class="slider__dot" type="button"></button>
+      </div>
+    </div>
+  </div>
+</section>
   </main>
 
-  <footer class=«footer»>
-    <div class=«container footer__row»>
-      <p>Телефон: <a href=«tel:+89304332857»>+8 930 433 2857</a></p>
-      <p>Email: <a href=«mailto:ascddf@gmail.com»>ascddf@gmail.com</a></p>
-    </div>
-  </footer>
-
-  <script src=«js/slider.js»></script>
+  <script src="script.js"></script>
 </body>
 </html>
