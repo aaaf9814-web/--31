@@ -287,3 +287,21 @@ a { text-decoration: none; color: inherit; }
 .slider__btn { display: none; }
 .footer__row { flex-direction: column; align-items: center; gap: 8px; }
 }
+/* Ошибка под полем */
+.field__error {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #e53935;
+  min-height: 18px;          /* чтобы поле не прыгало */
+}
+
+/* Когда есть ошибка — подсвечиваем поле */
+.field--error input,
+.field--error select {
+  border-color: #e53935;
+  background-color: #fff5f5;
+}
+
+.field--error .field__error {
+  display: block;
+}
